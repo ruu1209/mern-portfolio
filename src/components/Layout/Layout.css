@@ -1,0 +1,53 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: #0f172a;
+}
+
+.sidebar {
+  background: #111827;
+  color: white;
+  transition: all 0.4s ease;
+  position: sticky;
+  top: 0;
+  min-height: 100vh;
+  box-shadow: 4px 0 20px rgba(0,0,0,0.2);
+}
+
+.sidebar-open {
+  width: 280px;
+}
+
+.sidebar-close {
+  width: 90px;
+}
+
+.sidebar-toggle {
+  display: flex;
+  justify-content: flex-end;
+  padding: 15px;
+}
+
+.sidebar-toggle p {
+  cursor: pointer;
+  background: #38bdf8;
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.sidebar-toggle p:hover {
+  transform: scale(1.1);
+}
+
+.content {
+  flex: 1;
+  min-height: 100vh;
+  background: linear-gradient(
+    135deg,
+    #f8fafc,
+    #e0f2fe,
+    #eef2ff
+  );
+}
